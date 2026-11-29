@@ -3,16 +3,17 @@
    (Temporary palette; will be matched to the book cover.)
    ============================================================ */
 :root {
-  --sky: #2b7bd6;        /* main blue */
-  --sky-light: #d9f0ff;  /* pale sky backgrounds */
-  --navy: #14325c;       /* headings & text on light */
-  --sun: #ffc93c;        /* buy buttons & highlights */
-  --sun-dark: #e9a800;
-  --red: #ef5b3c;        /* accents */
-  --green: #3f8f6b;
-  --cream: #fff8ec;      /* page background */
-  --ink: #23303f;        /* body text */
-  --muted: #5b6b7d;
+  --sky: #0a68a8;        /* "& Adventures" blue from the cover */
+  --sky-light: #fdf1d4;  /* soft sunshine backgrounds */
+  --navy: #0b3f66;       /* headings & text on light */
+  --sun: #f8c546;        /* cover yellow: buy buttons & highlights */
+  --sun-dark: #d99a1c;
+  --red: #b8502c;        /* "Cash's Flight Plans" rust-orange from the cover */
+  --maroon: #7a3a2e;     /* author-name red-brown from the cover */
+  --green: #6f8f3a;
+  --cream: #fffaf0;      /* page background */
+  --ink: #2a2a2a;        /* body text */
+  --muted: #5f5a54;
   --white: #ffffff;
 
   --radius: 18px;
@@ -62,7 +63,7 @@ p { margin: 0 0 1em; }
 .btn-secondary { background: var(--sky); color: var(--white); }
 
 /* ---------- Header ---------- */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255, 248, 236, .95); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(20,50,92,.08); }
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255, 250, 240, .95); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(20,50,92,.08); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: .5em; font: 700 1.25rem var(--font-head); color: var(--navy); text-decoration: none; }
 .brand-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--sky); color: var(--sun); font-size: 1.2rem; }
@@ -89,7 +90,7 @@ p { margin: 0 0 1em; }
 .hero, .page-hero {
   position: relative; color: var(--white);
   background:
-    linear-gradient(90deg, rgba(20,50,92,.85) 0%, rgba(20,50,92,.55) 55%, rgba(20,50,92,.2) 100%),
+    linear-gradient(90deg, rgba(11,63,102,.88) 0%, rgba(11,63,102,.6) 50%, rgba(11,63,102,.15) 100%),
     var(--hero, none) center / cover no-repeat,
     linear-gradient(180deg, #4ba3e3 0%, #8fd0f7 55%, #3f8f6b 100%);
 }
@@ -158,5 +159,12 @@ p { margin: 0 0 1em; }
 .cta-cover { width: 130px; border-radius: 6px; box-shadow: var(--shadow); transform: rotate(-4deg); }
 .cta-inner p { color: var(--muted); }
 @media (max-width: 640px) { .cta-inner { flex-direction: column; text-align: center; gap: 24px; } }
-.site-footer { background: var(--navy); color: rgba(255,255,255,.8); padding: 24px 0; text-align: center; font-size: .95rem; }
+.site-footer { background: var(--maroon); color: rgba(255,255,255,.8); padding: 24px 0; text-align: center; font-size: .95rem; }
 .site-footer p { margin: 0; }
+
+/* ---------- Photo gallery (Cash's Story) ---------- */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 32px 0; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin: 0; }
+.gallery figcaption { font-size: .9rem; color: var(--muted); text-align: center; margin-top: 8px; }
+@media (max-width: 640px) { .gallery { grid-template-columns: 1fr 1fr; } }

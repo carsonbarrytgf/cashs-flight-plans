@@ -1,6 +1,6 @@
 ---
 title: "Welcome aboard!"
-image: /assets/images/cash-photo-placeholder.svg
+image: /assets/images/cash-western-wear.jpg
 ---
 
 This is an example post. Replace it with your first adventure, or delete this file.

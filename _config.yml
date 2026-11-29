@@ -5,7 +5,8 @@
 
 title: "Cash's Flight Plans & Adventures"
 author: "Toiresa Frazier"
-description: "A children's book about Cash, a real-life young adventurer, and the places his flight plans take him. Available now on Amazon."
+description: "A children's book about Cash, a real-life young adventurer who dreams of flying, and the places his flight plans take him. Available now on Amazon."
+image: "/assets/images/book-cover.jpg"   # picture shown when the site link is shared
 
 # Where every "Buy on Amazon" button goes
 amazon_url: "https://www.amazon.com/dp/1664216847"
@@ -15,7 +16,7 @@ amazon_url: "https://www.amazon.com/dp/1664216847"
 google_analytics: ""
 
 # Images (put new files in assets/images/ and change the names here)
-cover_image: "/assets/images/book-cover-placeholder.svg"
+cover_image: "/assets/images/book-cover.jpg"
 hero_image: "/assets/images/wallowa-lake.jpg"
 
 # Reader review shown on the home page
