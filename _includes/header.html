@@ -1,0 +1,17 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">✈</span>
+      <span>Cash's Flight Plans</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+    <nav class="site-nav" aria-label="Main">
+      {% assign links = "/|Home,/about-the-book/|The Book,/cashs-story/|Cash's Story,/adventures/|Adventures,/about-the-author/|The Author" | split: "," %}
+      {% for l in links %}{% assign p = l | split: "|" %}
+      <a href="{{ p[0] | relative_url }}"{% if page.url == p[0] %} aria-current="page"{% endif %}>{{ p[1] }}</a>
+      {% endfor %}
+      {% include buy-button.html where="nav" label="Buy the Book" size="sm" %}
+    </nav>
+  </div>
+</header>

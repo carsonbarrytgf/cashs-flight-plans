@@ -1,0 +1,8 @@
+<a class="card" href="{{ include.post.url | relative_url }}">
+  <img src="{{ include.post.image | default: '/assets/images/cash-photo-placeholder.svg' | relative_url }}" alt="" loading="lazy">
+  <div class="card-body">
+    <p class="card-date">{{ include.post.date | date: "%B %-d, %Y" }}</p>
+    <h3>{{ include.post.title }}</h3>
+    <p>{{ include.post.excerpt | strip_html | truncatewords: 22 }}</p>
+  </div>
+</a>

@@ -1,0 +1,70 @@
+---
+title: Home
+---
+<section class="hero" style="--hero: url('{{ site.hero_image | relative_url }}')">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">A children's picture book by {{ site.author }}</p>
+      <h1>{{ site.title }}</h1>
+      <p class="lead">Buckle up! Join Cash, a real-life young adventurer, as his flight plans take him to amazing places.</p>
+      <div class="hero-actions">
+        {% include buy-button.html where="hero" size="lg" %}
+        <a class="btn btn-ghost" href="{{ '/about-the-book/' | relative_url }}">Look inside the story</a>
+      </div>
+    </div>
+    <div class="hero-cover">
+      <img src="{{ site.cover_image | relative_url }}" alt="Cover of {{ site.title }}" width="420" height="560">
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 40 480 40 720 0s480-40 720 0v40H0z"/></svg>
+</section>
+
+<section class="wrap features">
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">🗺️</span>
+    <h3>Real adventures</h3>
+    <p>Inspired by the true travels of a real boy named Cash.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">✈️</span>
+    <h3>Made for young flyers</h3>
+    <p>A fun read-aloud for curious kids and the grown-ups who love them.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">⛰️</span>
+    <h3>Big imagination</h3>
+    <p>Encourages kids to dream big and plan their own adventures.</p>
+  </div>
+</section>
+
+{% if site.testimonial.quote %}
+<section class="testimonial-band">
+  <figure class="wrap testimonial">
+    <div class="stars" aria-label="{{ site.testimonial.rating }} out of 5 stars">{% for i in (1..site.testimonial.rating) %}★{% endfor %}</div>
+    <blockquote>“{{ site.testimonial.quote }}”</blockquote>
+    <figcaption>— {{ site.testimonial.name }}, on Amazon</figcaption>
+  </figure>
+</section>
+{% endif %}
+
+<section class="wrap split">
+  <img class="photo" src="{{ '/assets/images/cash-photo-placeholder.svg' | relative_url }}" alt="Cash" loading="lazy">
+  <div>
+    <p class="eyebrow">The real pilot</p>
+    <h2>Meet Cash</h2>
+    <p>Cash is a real kid with a big love for adventure. Find out how his travels became the flight plans in this book.</p>
+    <a class="btn btn-secondary" href="{{ '/cashs-story/' | relative_url }}">Read Cash's story</a>
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="wrap latest">
+  <div class="section-head">
+    <h2>Latest adventures</h2>
+    <a href="{{ '/adventures/' | relative_url }}">See all →</a>
+  </div>
+  <div class="cards">
+    {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+</section>
+{% endif %}

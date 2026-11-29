@@ -1,0 +1,14 @@
+---
+layout: page
+title: Adventures
+eyebrow: "News, photos & stories"
+subtitle: "Follow along with Cash's latest flight plans"
+permalink: /adventures/
+---
+{% if site.posts.size > 0 %}
+<div class="cards">
+  {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+</div>
+{% else %}
+<p><em>New adventures are coming soon. Check back for updates!</em></p>
+{% endif %}

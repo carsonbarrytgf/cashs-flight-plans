@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<section class="page-hero" style="--hero: url('{{ page.image | default: site.hero_image | relative_url }}')">
+  <div class="wrap">
+    <p class="eyebrow"><a href="{{ '/adventures/' | relative_url }}">← All adventures</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.date | date: "%B %-d, %Y" }}</p>
+  </div>
+</section>
+<article class="wrap prose">
+  {{ content }}
+</article>

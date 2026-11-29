@@ -1,0 +1,15 @@
+<section class="cta-band">
+  <div class="wrap cta-inner">
+    <img src="{{ site.cover_image | relative_url }}" alt="Cover of {{ site.title }}" class="cta-cover" loading="lazy">
+    <div>
+      <h2>Ready for takeoff?</h2>
+      <p>Bring Cash's adventures home for the young explorer in your life.</p>
+      {% include buy-button.html where="footer" %}
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }} &middot; {{ site.title }}</p>
+  </div>
+</footer>

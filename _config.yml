@@ -1,0 +1,46 @@
+# ============================================================
+#  SITE SETTINGS — edit the values on the right of each colon.
+#  After saving, the live site updates in about a minute.
+# ============================================================
+
+title: "Cash's Flight Plans & Adventures"
+author: "Toiresa Frazier"
+description: "A children's book about Cash, a real-life young adventurer, and the places his flight plans take him. Available now on Amazon."
+
+# Where every "Buy on Amazon" button goes
+amazon_url: "https://www.amazon.com/dp/1664216847"
+
+# Google Analytics 4 Measurement ID (looks like G-ABC123XYZ).
+# Leave blank ("") to turn tracking off.
+google_analytics: ""
+
+# Images (put new files in assets/images/ and change the names here)
+cover_image: "/assets/images/book-cover-placeholder.svg"
+hero_image: "/assets/images/wallowa-lake.jpg"
+
+# Reader review shown on the home page
+testimonial:
+  quote: "Paste the Amazon review text here."
+  name: "Amazon customer"
+  rating: 5
+
+# Your web address once the domain is connected, e.g. "https://cashsflightplans.com"
+url: ""
+baseurl: ""
+
+# ---- Technical settings (no need to change) ----
+lang: en
+timezone: America/Los_Angeles
+permalink: /adventures/:year/:month/:title/
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope: { path: "", type: "posts" }
+    values: { layout: "post" }
+  - scope: { path: "" }
+    values: { layout: "default" }

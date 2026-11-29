@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560">
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4f5"/><stop offset="1" stop-color="#d9f0ff"/></linearGradient></defs>
+  <rect width="420" height="560" rx="10" fill="url(#s)"/>
+  <path d="M0 430 110 330l70 60 90-110 150 150v130H0z" fill="#3f8f6b"/>
+  <path d="M0 470c90-30 200-30 420 0v90H0z" fill="#2b6fb5"/>
+  <g transform="translate(240 230) rotate(-15)" fill="#ef5b3c"><path d="M-60 0h120l12 8-12 8H-60z"/><path d="M-10 4l-30-45h18L20 4zM-10 12l-30 45h18L20 12zM-58 4l-12-22h10l16 22z"/></g>
+  <text x="210" y="70" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="40" fill="#14325c">Cash's</text>
+  <text x="210" y="112" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="30" fill="#14325c">Flight Plans &amp;</text>
+  <text x="210" y="148" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="30" fill="#14325c">Adventures</text>
+  <text x="210" y="530" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#fff">Cover image coming soon</text>
+</svg>

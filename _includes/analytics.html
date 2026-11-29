@@ -1,0 +1,14 @@
+{% if site.google_analytics and site.google_analytics != "" and jekyll.environment == "production" %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.google_analytics }}');
+  // Count clicks on any "Buy on Amazon" button as a conversion-ready event
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-buy]');
+    if (a) gtag('event', 'buy_on_amazon_click', { link_location: a.getAttribute('data-buy') });
+  });
+</script>
+{% endif %}
