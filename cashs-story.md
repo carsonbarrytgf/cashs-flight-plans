@@ -19,7 +19,7 @@ permalink: /cashs-story/
     <figcaption>A future pilot in the making</figcaption>
   </figure>
   <figure>
-    <img src="/assets/images/cash-western-wear.jpg" alt="Cash and a buddy dressed up in western shirts and cowboy boots" loading="lazy">
+    <img src="/assets/images/cash-western-wear.jpg" alt="Cash and his half-brother Grady dressed up in western shirts and cowboy boots" loading="lazy">
     <figcaption>Dressed up and ready to go</figcaption>
   </figure>
   <figure>
