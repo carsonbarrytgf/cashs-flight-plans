@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Cash's Story
+title: Meet Cash
 eyebrow: "The real boy behind the book"
 subtitle: "How a real-life adventurer inspired every page"
 permalink: /cashs-story/
