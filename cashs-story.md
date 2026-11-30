@@ -25,15 +25,15 @@ His story is about so much more than the time he was given. It is about the life
 
 <div class="gallery" markdown="0">
   <figure>
-    <img src="/assets/images/cash-at-the-controls.jpg" alt="Cash wearing a headset with his hand on the controls in a small airplane cockpit" loading="lazy">
-    <figcaption>At the controls</figcaption>
+    <img src="/assets/images/cash-at-the-controls.jpg" style="object-position: 88% center" alt="Cash wearing a headset with his hand on the controls in a small airplane cockpit" loading="lazy">
+    <figcaption>Cash at the Controls</figcaption>
   </figure>
   <figure>
-    <img src="/assets/images/cash-with-glider.jpg" alt="Cash reaching up to touch the wing of a glider while talking with a pilot on the airfield" loading="lazy">
-    <figcaption>Learning about gliders</figcaption>
+    <img src="/assets/images/cash-with-glider.jpg" style="object-position: 76% center" alt="Cash reaching up to touch the wing of a glider while talking with a pilot on the airfield" loading="lazy">
+    <figcaption>Cash Talking with Crew</figcaption>
   </figure>
   <figure>
     <img src="/assets/images/cash-on-the-wing.jpg" alt="Cash giving two thumbs up while standing on the wing of a red and white airplane" loading="lazy">
-    <figcaption>Two thumbs up</figcaption>
+    <figcaption>Cash Enjoying the Airport</figcaption>
   </figure>
 </div>
