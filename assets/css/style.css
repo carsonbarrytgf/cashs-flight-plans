@@ -163,8 +163,9 @@ p { margin: 0 0 1em; }
 .site-footer p { margin: 0; }
 
 /* ---------- Photo gallery (Cash's Story) ---------- */
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 32px 0; }
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 40px 0; }
+.gallery figure:first-child { grid-column: 1 / -1; }
 .gallery figure { margin: 0; }
-.gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin: 0; }
+.gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin: 0; }
 .gallery figcaption { font-size: .9rem; color: var(--muted); text-align: center; margin-top: 8px; }
-@media (max-width: 640px) { .gallery { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .gallery { grid-template-columns: 1fr; } }
