@@ -124,7 +124,7 @@ p { margin: 0 0 1em; }
 .testimonial figcaption { opacity: .9; }
 
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 72px 0; }
-.photo { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; max-width: 480px; margin-inline: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; }
 @media (max-width: 800px) { .split { grid-template-columns: 1fr; gap: 24px; padding: 48px 0; } }
 
 .latest { padding: 0 0 72px; }
